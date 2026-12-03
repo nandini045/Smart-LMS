@@ -28,7 +28,7 @@ Smart LMS is a role-based learning management application built with React, Fast
 
 ## Source code
 
-The complete cleaned source tree is included in **[Smart-LMS-source.zip](./Smart-LMS-source.zip)**. Download and extract it to view the `backend/`, `frontend/` and `face_service/` folders. The archive excludes local environments, runtime uploads and real credentials.
+The cleaned source bundle is prepared separately as `Smart-LMS-source.zip`. To add it to this repository, upload the ZIP from the GitHub repository page using **Add file → Upload files**, then commit the upload. Extract it locally to browse the `backend/`, `frontend/` and `face_service/` folders.
 
 ## Prerequisites
 
@@ -39,14 +39,14 @@ The complete cleaned source tree is included in **[Smart-LMS-source.zip](./Smart
 
 ## Setup
 
-### 1. Clone and extract the source archive
+### 1. Clone the repository
 
 ```bash
 git clone https://github.com/nandini045/Smart-LMS.git
 cd Smart-LMS
 ```
 
-Download **Smart-LMS-source.zip** from the repository page and extract it. Run the following commands from the extracted source directory.
+After adding the source archive, download and extract it from the repository page. Run setup commands from the extracted source directory.
 
 ### 2. Configure environment variables
 
@@ -66,8 +66,6 @@ Never commit `.env`. Use a unique, randomly generated `SECRET_KEY`.
 
 ### 3. Start the FastAPI backend
 
-From the extracted source directory:
-
 ```powershell
 cd backend/app
 python -m venv .venv
@@ -81,7 +79,7 @@ Health check: `http://127.0.0.1:8001/health`
 
 ### 4. Start the FaceNet service
 
-Open another terminal in the extracted source directory:
+Open another terminal in the source directory:
 
 ```powershell
 cd backend/app
@@ -94,8 +92,6 @@ uvicorn face_service:app --reload --host 127.0.0.1 --port 8002
 Health check: `http://127.0.0.1:8002/health`. The first start may download pretrained FaceNet weights. PyTorch installation can vary by operating system and hardware.
 
 ### 5. Start the React frontend
-
-Open a third terminal in the extracted source directory:
 
 ```bash
 cd frontend
